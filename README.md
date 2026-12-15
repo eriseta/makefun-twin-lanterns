@@ -32,6 +32,15 @@ same code twice — the twin panel flips exactly the listed differences.
 - Combos pay bonus points; hints pulse an amber ring and cost 50 points.
 - Clearing a scene banks a time bonus and restores one hint.
 
+## Accessibility
+
+The canvas carries an `aria-label` describing how to play, and a polite
+live-region status line (`role="status"`, `aria-live="polite"`) announces
+every find, miss, hint, pause, and scene change, including how many
+differences remain. The whole game is playable without a mouse: arrow keys
+or WASD steer the visible keyboard ring across either panel, Tab switches
+panel, and Enter marks the spot under the ring.
+
 ## Run it
 
 Open `game/index.html` in a desktop browser, or serve the folder with any
